@@ -1,5 +1,17 @@
-* [Niðurhala hönnunarteikningu](https://github.com/Hlynursmari/VerkS1/blob/master/Modified%20Arduino%20Uno%20Box.stl)
-1. [Hönnunarteikning í Tinkercad](https://www.tinkercad.com/things/hJTZtO8NAho-modified-arduino-uno-box)
+* Tilgangur:
+**** Tilgangur við að gera svona kassa er til að verndma Arduino tölvuna sem er mjög viðkvæm. er helst að passa svo hún detti ekki eða svo ekkert dettur á hana.
+
+
+
+
+
+
+
+
+
+
+* [Niðurhala hönnunarteikningu](https://github.com/Hlynursmari/VerkS1/blob/master/Modified%20Arduino%20Uno%20Box.stl) 
+* [Hönnunarteikning í Tinkercad](https://www.tinkercad.com/things/hJTZtO8NAho-modified-arduino-uno-box)
 
 * Myndir af mælingum
 ![Mynd1](https://github.com/Hlynursmari/VerkS1/blob/master/Capture.PNG)
