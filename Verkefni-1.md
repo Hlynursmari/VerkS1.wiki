@@ -1,12 +1,6 @@
-* Tilgangur:
-**** Tilgangur við að gera svona kassa er til að verndma Arduino tölvuna sem er mjög viðkvæm. er helst að passa svo hún detti ekki eða svo ekkert dettur á hana.
+* > Tilgangur: Tilgangur við að gera svona kassa er til að vernda Arduino tölvuna sem er mjög viðkvæm. er helst að passa svo hún detti ekki eða svo ekkert dettur á hana.
 
-
-
-
-
-
-
+* > Helstu atriði og vandamál
 
 
 
