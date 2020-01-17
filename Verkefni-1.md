@@ -1,6 +1,11 @@
-* > Tilgangur: Tilgangur við að gera svona kassa er til að vernda Arduino tölvuna sem er mjög viðkvæm. er helst að passa svo hún detti ekki eða svo ekkert dettur á hana.
+* Tilgangur: Tilgangur við að gera svona kassa er til að vernda Arduino tölvuna sem er mjög viðkvæm. er helst að passa svo hún detti ekki eða svo ekkert dettur á hana.
 
-* > Helstu atriði og vandamál
+* Helstu atriði og vandamál: aðal vandamálið var að láta allt passa saman i kassann því 3D prentarinn er ekki það nákvæmur það sem ég þurfti mest að passa mig á vöru götin á kassanum fyrir skrúfurnar,götin til að ná að tengja og lokið svo það er hægt að loka því
+
+* hjk
+
+
+
 
 
 
