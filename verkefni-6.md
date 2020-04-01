@@ -7,6 +7,7 @@
      * DC mótor notar 2 víra meðan Servo mótor notar 3, Power, Ground og controle, Servo mótor er samsettur af fjórum hlutum DC mótor, gírbúnaði, stjórnrás og stöðuskynjara en ekki DC mótor
     
 * Hvernig er hægt að stjórna í hvora áttina DC mótor snýst?
+     * DC mótor getur farið í báðar áttir. fer bara eftir hvort þú ert með plús í plús eða plús í mínus
 
 * Hvað gerir transistor?
 
