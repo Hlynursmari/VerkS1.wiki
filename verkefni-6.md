@@ -16,5 +16,7 @@
      * NPN transistor er opinn þegar rafmagn fer í gegnum sig en PNP transistor er hinsvegar opinn þegar rafgamn fer ekki i gegnum sig.
 
 * Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
+     * Við notum PWM (pulse width modulation) til að stjórna hversu mikið pulse er og stjórna the duty cycle, meðan the output voltage er ON eða OFF.
 
 * Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
+     * Diode er svo að það er til örug leið fyrir rafmagn að ferðast í rétta átt. Viðnám er til að stjórna hversu mikið rafmagn fer i gegn um rásina og transistorinn er þvi DC mótor er svo við getum stjórnað hvort motorin fer i gang eða til að applyfia hann.
