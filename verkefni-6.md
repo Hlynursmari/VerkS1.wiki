@@ -10,9 +10,8 @@
      * DC mótor getur farið í báðar áttir. fer bara eftir hvort þú ert með plús í plús eða plús í mínus
 
 * Hvað gerir transistor?
+     * transistor getur annað hvort virkað sem switch eða amplifier
 
 *  Hver er munurinn á NPN og PNP transistorum?
+     * NPN transistor er opinn þegar rafmagn fer í gegnum sig en PNP transistor er hinsvegar opinn þegar rafgamn fer ekki i gegnum sig.
 
-* Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor?
-     * DC mótor notar bara 2 víra og er analog mótor meðan Stepper mótor notar 4 eða fleiri og er digital mótor og er með tvó eða fleiri coils.
-    
