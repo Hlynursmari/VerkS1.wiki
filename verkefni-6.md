@@ -1,6 +1,6 @@
 ## DC motor og Transistors
 
-*Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor?
+* Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor?
 
 * Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
   
