@@ -15,3 +15,6 @@
 *  Hver er munurinn á NPN og PNP transistorum?
      * NPN transistor er opinn þegar rafmagn fer í gegnum sig en PNP transistor er hinsvegar opinn þegar rafgamn fer ekki i gegnum sig.
 
+* Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
+
+* Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
