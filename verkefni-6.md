@@ -1,9 +1,11 @@
+## DC motor og Transistors
 *Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor?
 
-*Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
+
+* Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
   
-# Hvernig er hægt að stjórna í hvora áttina DC mótor snýst?
+* Hvernig er hægt að stjórna í hvora áttina DC mótor snýst?
 
-# Hvað gerir transistor?
+* Hvað gerir transistor?
 
-#  Hver er munurinn á NPN og PNP transistorum?
+*  Hver er munurinn á NPN og PNP transistorum?
