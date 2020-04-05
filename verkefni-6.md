@@ -27,10 +27,11 @@
 ## Servo Motor
 
 * Afhverju er heppilegt að nota rafþéttir með servo motor?
-     * 
+     * servo motor tekur inn mikin current a stuttum timum, rafþéttir hjalpar rafmagninu að fara more smootly svo hann fær ekki of mikið eða of lítið af rafmagni
 
 * Hver er munurinn á batterí og rafþéttir (capacitor)?
-     * 
+     * batterí hefur rafmagn fyrir fram en rafþéttir þarf að fá rafmagn fyrst frá external source.
+     * batteri býr til rafmagn en rafþéttir geymir rafmagn
 
 * Nefndu dæmi um i hvaða tilfellum eftirfarandi mótorgerðir væru notaðar:
      * Hefðbundinn DC mótor
