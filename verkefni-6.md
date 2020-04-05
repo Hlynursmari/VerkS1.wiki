@@ -23,3 +23,19 @@
 
 * [dc motor, tinkercad](https://www.tinkercad.com/things/iNu4MyHFb8Z-copy-of-arduino-mosfet-dc-motor-driver/editel?sharecode=nA_LjdPOYMRHcczZmgcFZC_YdrZDh2alXR7bDpE-vhg=)
 * [Servo Motor, tinkercad](https://www.tinkercad.com/things/h8aALliAIOA-brilliant-albar-jaagub/editel?sharecode=afgVbfktQ6cSkmlc6YWwaiJnWbKZVjfINjp8ZGPJzdo)
+
+## Servo Motor
+
+*Afhverju er heppilegt að nota rafþéttir með servo motor?
+     * 
+
+*Hver er munurinn á batterí og rafþéttir (capacitor)?
+     * 
+
+*Nefndu dæmi um i hvaða tilfellum eftirfarandi mótorgerðir væru notaðar:
+     * Hefðbundinn DC mótor
+     * Skrefmótor.
+     * Stýrimótor.
+
+*Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
+     * 
