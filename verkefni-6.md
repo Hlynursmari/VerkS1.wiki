@@ -34,9 +34,9 @@
      * batteri býr til rafmagn en rafþéttir geymir rafmagn
 
 * Nefndu dæmi um i hvaða tilfellum eftirfarandi mótorgerðir væru notaðar:
-     * Hefðbundinn DC mótor
-     * Skrefmótor.
-     * Stýrimótor.
+     * Hefðbundinn DC mótor er mest notaður fyrir power tools, leikföng, appliances og mörg industrial machines
+     * Skrefmótor er oft notaður í high prentara, disc drivers og oðrum tækjumn þar sem það þarf nákvæmi.
+     * Stýrimótor er t.d. notað í bílum til að stýra og fleyri tækjum sem þú þarf að stýra
 
 * Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
-     * 
+     * það mun fara 90°
