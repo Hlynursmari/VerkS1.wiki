@@ -40,3 +40,5 @@
 
 * Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
      * það mun fara 90°
+
+## PS náði ekki að setja myndböndin inn á github en þær eru á innu.
