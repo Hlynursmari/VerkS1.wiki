@@ -22,3 +22,4 @@
      * Diode er svo að það er til örug leið fyrir rafmagn að ferðast í rétta átt. Viðnám er til að stjórna hversu mikið rafmagn fer i gegn um rásina og transistorinn er þvi DC mótor er svo við getum stjórnað hvort motorin fer i gang eða til að applyfia hann.
 
 * [dc motor, tinkercad](https://www.tinkercad.com/things/iNu4MyHFb8Z-copy-of-arduino-mosfet-dc-motor-driver/editel?sharecode=nA_LjdPOYMRHcczZmgcFZC_YdrZDh2alXR7bDpE-vhg=)
+* [dc motor, tinkercad](https://www.tinkercad.com/things/h8aALliAIOA-brilliant-albar-jaagub/editel?sharecode=afgVbfktQ6cSkmlc6YWwaiJnWbKZVjfINjp8ZGPJzdo)
