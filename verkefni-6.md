@@ -21,4 +21,4 @@
 * Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
      * Diode er svo að það er til örug leið fyrir rafmagn að ferðast í rétta átt. Viðnám er til að stjórna hversu mikið rafmagn fer i gegn um rásina og transistorinn er þvi DC mótor er svo við getum stjórnað hvort motorin fer i gang eða til að applyfia hann.
 
-* [teikning](https://github.com/Hlynursmari/VerkS1/blob/master/Modified%20Arduino%20Uno%20Box.stl)
+* [dc motor, tinkercad](https://https://www.tinkercad.com/things/iNu4MyHFb8Z-copy-of-arduino-mosfet-dc-motor-driver)
