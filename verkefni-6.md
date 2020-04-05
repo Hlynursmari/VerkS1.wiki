@@ -26,16 +26,16 @@
 
 ## Servo Motor
 
-*Afhverju er heppilegt að nota rafþéttir með servo motor?
+* Afhverju er heppilegt að nota rafþéttir með servo motor?
      * 
 
-*Hver er munurinn á batterí og rafþéttir (capacitor)?
+* Hver er munurinn á batterí og rafþéttir (capacitor)?
      * 
 
-*Nefndu dæmi um i hvaða tilfellum eftirfarandi mótorgerðir væru notaðar:
+* Nefndu dæmi um i hvaða tilfellum eftirfarandi mótorgerðir væru notaðar:
      * Hefðbundinn DC mótor
      * Skrefmótor.
      * Stýrimótor.
 
-*Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
+* Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
      * 
