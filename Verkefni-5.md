@@ -1,1 +1,1 @@
-hæ
+* [Hönnunarteikning í Tinkercad](https://www.tinkercad.com/things/hJTZtO8NAho-modified-arduino-uno-box)
